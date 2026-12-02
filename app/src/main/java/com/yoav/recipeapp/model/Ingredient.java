@@ -17,7 +17,7 @@ public class Ingredient {
         this.unit = unit;
     }
 
-    public Ingredient(String name, double quantity, String unit) { // github
+    public Ingredient(String name, double quantity, String unit) {
         this.name = name;
         this.quantity = quantity;
         this.unit = unit;
